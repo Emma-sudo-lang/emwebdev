@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<style type = "text/css">
+<body> 
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HTML & CSS Guide</title>
+
+<style>
+
+/* Main website */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #6287AC;
+    color: #222;
+}
+
+/* Header TOP OF THE WEBSITE */
+header {
+    background-color: #3674D9;
+    color: white;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-weight: bold;
+    border: 2px solid white;
+    padding: 10px;
+}
+
+header h1 {
+    text-align: center;
+    font-size: 24px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+}
+
+/* Main layout */
+.container {
+    padding: 15px;
+}
+
+/* Top information sections */
+.top {
+    display: flex;
+    gap: 10px;
+}
+
+.info {
+    background-color: #d6d3ce;
+    padding: 15px;
+    flex: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.info img {
+    width: 55px;
+}
+
+.quicklinks {
+    background-color: #A4B6AE;
+    padding: 15px;
+    flex: 1;
+    margin-bottom: 10px;
+}
+
+.quicklinks a {
+    display: block;
+    color: #OBOEOD;
+    margin: 10px 0;
+}
+
+/* HTML and CSS content boxes */
+.section {
+    background-color: #978AA3;
+    padding: 20px;
+    margin-bottom: 15px;
+    min-height: 150px;
+}
+
+.section h2 {
+    color: #15264c;
+}
+
+/* Example buttons */
+.example {
+    background-color: #15264c;
+    color: white;
+    padding: 10px;
+    margin: 10px 0;
+    width: fit-content;
+}
+
+/* Table */
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #15264c;
+    padding: 10px;
+    text-align: left;
+}
+
+/* Form */
+input, textarea {
+    padding: 8px;
+    margin: 5px;
+}
+
+/* Footer */
+footer {
+    background-color: #15264c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Back to top */
+.topbutton {
+    background-color: #15264c;
+    color: white;
+    padding: 12px;
+    border-radius: 50%;
+    text-decoration: none;
+    float: right;
+}
+
+/* Links when hovered over */
+a:hover {
+    color: #e85b43;
+}
+
+/* Mobile layout */
+@media screen and (max-width: 600px) {
+    .top {
+        flex-direction: column;
+    }
+
+    header {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: inline-block;
+    }
+}
+
+</style>
+</head>
+
+<body id="top">
+
+<!-- HEADER -->
+<header>
+
+    <div class="logo">
+        <img src="html img/htmllogo.png" alt="HTML5 Logo">
+    </div>
+
+    <div>
+        <h1>HTML & CSS GUIDE</h1>
+        <p>A beginners guide to getting started</p>
+    </div>
+
+    <nav>
+        <a href="#html">HTML</a>
+        <a href="#css">CSS</a>
+        <a href="#examples">Examples</a>
+    </nav>
+
+</header>
+
+
+<div class="container">
+
+<!-- TOP INFORMATION -->
+<div class="top">
+
+    <div style="flex: 2;">
+
+        <div class="info">
+            <div>
+                <h3>What is HTML?</h3>
+                <p>HTML is the language used to create the structure of a webaite. it tells a web browser what to display, like text,pictures,heading,links and buttons.</p>
+            </div>
+
+            <img src="https://www.w3.org/html/logo/downloads/HTML5_Badge.svg"
+                 alt="HTML5 logo">
+        </div>
+
+        <div class="info">
+            <div>
+                <h3>What is CSS?</h3>
+                <p>css is mainly usec to style and visually lay out web page written in makeup languages.</p>
+            </div>
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg"
+                 alt="CSS3 logo">
+        </div>
+
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="quicklinks">
+        <h3>Quicklinks</h3>
+
+        <a href="https://www.w3schools.com/html/">W3Schools</a>
+        <a href="https://developer.mozilla.org/">MDN Website</a>
+        <a href="#examples">Try it</a>
+        <a href="#examples">Sample Text</a>
+        <a href="#footer">Link to FTP Project</a>
+    </div>
+
+</div>
+
+
+<!-- HTML SECTION -->
+<div class="section" id="html">
+
+    <h2>HTML</h2>
+
+    <p>HTML is mainly used to define the structure and meaning of content on a wed page so a when you click in to the browsers will display it.</p>
+
+    <h3>What is HTML?</h3>
+
+    <p>
+        HTML stands for Hypertext Markup Language.
+        It is used to create the structure and content
+        of a website.
+    </p>
+
+    <h3>HTML Examples</h3>
+
+    <div class="example">
+        &lt;p&gt; This is a paragraph &lt;/p&gt;
+    </div>
+
+    <div class="example">
+        &lt;h1&gt; This is a heading &lt;/h1&gt;
+    </div>
+
+    <h3>HTML Table</h3>
+
+    <table>
+        <tr>
+            <th>HTML Tag</th>
+            <th>What it does</th>
+        </tr>
+
+        <tr>
+            <td>&lt;h1&gt;</td>
+            <td>Creates a heading</td>
+        </tr>
+
+        <tr>
+            <td>&lt;p&gt;</td>
+            <td>Creates a paragraph</td>
+        </tr>
+
+        <tr>
+            <td>&lt;img&gt;</td>
+            <td>Adds an image</td>
+        </tr>
+        
+    </table>
+
+    <h3>HTML Form</h3>
+
+    <form>
+        <label>Name:</label>
+        <input type="text" placeholder="Enter your name">
+
+        <br>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email">
+
+        <br>
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <h3>Special Characters</h3>
+
+    <p>
+        &amp; = Ampersand
+        <br>
+        &copy; = Copyright
+        <br>
+        &lt; = Less than
+        <br>
+        &gt; = Greater than
+    </p>
+
+</div>
+
+
+<!-- CSS SECTION -->
+<div class="section" id="css">
+
+    <h2>CSS</h2>
+
+    <p> css is used to style and design website. css works togther with html to make website look better. it allows you to change colour,background, front, text sizes,borders and layout of a webpage.</p>
+
+    <h3>What is CSS?</h3>
+
+    <p>
+        CSS stands for Cascading Style Sheets.
+        It is used to style a website by changing
+        colours, fonts, backgrounds and layouts.
+    </p>
+
+    <h3>CSS Examples</h3>
+
+    <p>CSS can change the colour of text.</p>
+
+    <div class="example">
+        This is an example of a styled box.
+    </div>
+
+    <h3>CSS Properties</h3>
+
+    <ul>
+        <li>Color - changes text colour.</li>
+        <li>Background-color - changes background colour.</li>
+        <li>Font-size - changes text size.</li>
+        <li>Border - adds a border around an element.</li>
+        <li>Padding - adds space inside a box.</li>
+        <li>Margin - adds space outside a box.</li>
+    </ul>
+
+    <h3>CSS Selectors</h3>
+
+    <p>Element selector: p { color: blue; }</p>
+    <p>Class selector: .box { padding: 10px; }</p>
+    <p>ID selector: #top { background-color: blue; }</p>
+
+</div>
+
+
+<!-- EXAMPLES SECTION -->
+<div class="section" id="examples">
+
+    <h2>Examples</h2>
+
+    <p>Here are some examples of HTML and CSS.</p>
+
+    <h3>HTML Hyperlink</h3>
+
+    <a href="https://www.w3schools.com/html/">
+        Learn more about HTML
+    </a>
+
+    <h3>HTML Image</h3>
+
+    <p>The logos above are examples of images added using HTML.</p>
+
+    <h3>CSS Hover Example</h3>
+
+    <p>Move your mouse over the navigation links to see the hover effect.</p>
+
+</div>
+
+
+<!-- BACK TO TOP -->
+<a href="#top" class="topbutton">↑</a>
+
+<div style="clear: both;"></div>
+
+</div>
+
+
+<!-- FOOTER -->
+<footer id="footer">
+
+    <p>HTML & CSS Beginners Guide</p>
+    <p>Created as part of my Web Design Assignment.</p>
+
+</footer>
+
+</body>
+</html>
+
+
+</body>
+</html>
